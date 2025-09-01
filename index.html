@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ПодаруйСвято🎉</title>
+    <meta name="description"
+        content="Створюємо святкові лендінги-привітання з фото, побажаннями та музикою — для дня народження, весілля чи хрещення. Подарунок, що запам’ятається." />
+    <meta name="keywords"
+        content="привітання, лендінг, день народження, весілля, хрещення, подарунки, святкові привітання, випуск тощо" />
+    <meta name="author" content="ПодаруйСвято" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://give-a-giftholiday.netlify.app/" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="ПодаруйСвято🎉" />
+    <meta property="og:description"
+        content="Персоналізовані лендінги-привітання: день народження, весілля, хрещення." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://give-a-giftholiday.netlify.app/" />
+    <meta property="og:image" content="https://give-a-giftholiday.netlify.app/og-home.png" />
+    <meta property="og:image:alt" content="Платформа Привітань — оглядова картинка" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ПодаруйСвято🎉" />
+    <meta name="twitter:description"
+        content="Персоналізовані лендінги-привітання: день народження, весілля, хрещення." />
+    <meta name="twitter:image" content="https://give-a-giftholiday.netlify.app/og-home.png" />
+    <meta name="twitter:image:alt" content="Платформа Привітань — оглядова картинка" />
+
+    <!-- Favicon and Manifest -->
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Pacifico&display=swap"
+        rel="stylesheet" />
+
+    <meta name="theme-color" content="#ff6600" />
+
+    <meta name="google-site-verification" content="NENupnhetpOzhpJtPcnIYub-IltNktadg32jsee_qR4" />
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-SNCET4QKVM"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-SNCET4QKVM');
+    </script>
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <header class="header">
+        <button id="burgerBtn" class="burger-btn" aria-label="Відкрити меню" aria-expanded="false"
+            aria-controls="navMenu">
+            <span class="burger-line"></span>
+            <span class="burger-line"></span>
+            <span class="burger-line"></span>
+        </button>
+
+        <div class="container header-container">
+            <a href="index.html" class="logo">🎉 <span>ПодаруйСвято</span></a>
+            <nav id="navMenu" class="nav">
+                <ul class="nav-list">
+                    <li><a href="birthday.html" class="nav-link">День народження</a></li>
+                    <li><a href="wedding.html" class="nav-link">Весілля</a></li>
+                    <li><a href="christening.html" class="nav-link">Хрещення</a></li>
+                    <li><a href="graduation.html" class="nav-link">Останій дзвоник</a></li>
+                    <li><a href="graduation.html" class="nav-link">Випуск</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Шапка -->
+        <section class="hero">
+            <div class="container hero-container">
+                <h1 class="hero-title">Вітайте по-особливому!</h1>
+                <p class="hero-subtitle">Готові лендінги-привітання для будь-яких подій: від дня народження до весілля.
+                </p>
+            </div>
+            <div class="confetti-container" aria-hidden="true"></div>
+        </section>
+        <!-- Каталог привітань -->
+        <section id="catalog" class="catalog section">
+            <div class="container">
+                <h2 class="section-title">Каталог привітань</h2>
+                <div class="catalog-grid">
+                    <article class="card">
+                        <img src="images/birthday-preview.png" alt="День народження" loading="lazy" />
+                        <h3>День народження</h3>
+                        <p>Яскраві та теплі привітання для ваших близьких.</p>
+                        <a href="birthday.html" class="btn btn-secondary">Переглянути</a>
+                    </article>
+                    <article class="card">
+                        <img src="images/wedding-preview.png" alt="Весілля" loading="lazy" />
+                        <h3>Весілля</h3>
+                        <p>Романтика та святковий настрій для найважливішого дня.</p>
+                        <a href="wedding.html" class="btn btn-secondary">Переглянути</a>
+                    </article>
+                    <article class="card">
+                        <img src="images/christening-preview.jpg" alt="Хрещення" loading="lazy" />
+                        <h3>Хрещення</h3>
+                        <p>Ніжні й душевні привітання для маленьких ангелів.</p>
+                        <a href="christening.html" class="btn btn-secondary">Переглянути</a>
+                    </article>
+                    <article class="card">
+                        <img src="images/graduation-preview.jpg" alt="Випуск" loading="lazy" />
+                        <h3 style="text-align: center;">
+                            Останій дзвоник<br>
+                            <span style="display: block;">Випуск</span>
+                        </h3>
+
+                        <p>Святкові та натхненні привітання для випускників.</p>
+                        <a href="graduation.html" class="btn btn-secondary">Переглянути</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <!-- Замовити -->
+        <section class="cta-order">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>Потрібен святковий лендінг під ваше свято?</h2>
+                    <p>Ми створюємо персоналізовані сценарії та дизайни. Зв'яжіться з нами, і ми допоможемо оформити
+                        саме те
+                        привітання, яке запам’ятається надовго.</p>
+                </div>
+                <div class="cta-action">
+                    <a href="order.html" class="cta-button">Зв'язатись для замовлення</a>
+                </div>
+            </div>
+        </section>
+        <!-- Поділитися платформою -->
+        <section class="share section">
+            <div class="container">
+                <h2 class="section-title">Поділитися платформою</h2>
+                <p>Розкажіть друзям про нас, щоб світ став теплішим і радіснішим.</p>
+                <button id="shareBtn" class="btn btn-primary share-btn" aria-haspopup="true"
+                    aria-expanded="false">Поділитися</button>
+
+                <div id="shareMenu" class="share-menu hidden" role="menu" aria-label="Меню соціального поширення">
+                    <button id="closeShare" class="close-share" aria-label="Закрити меню">&times;</button>
+                    <ul class="share-list">
+                        <li><a href="#" data-share="facebook" role="menuitem" tabindex="0" title="Facebook">Facebook</a>
+                        </li>
+                        <li><a href="#" data-share="twitter" role="menuitem" tabindex="0" title="Twitter">Twitter</a>
+                        </li>
+                        <li><a href="#" data-share="telegram" role="menuitem" tabindex="0" title="Telegram">Telegram</a>
+                        </li>
+                        <li><a href="#" data-share="linkedin" role="menuitem" tabindex="0" title="LinkedIn">LinkedIn</a>
+                        </li>
+                        <li><a href="#" data-share="whatsapp" role="menuitem" tabindex="0" title="WhatsApp">WhatsApp</a>
+                        </li>
+                        <li><button id="copyLink" role="menuitem" tabindex="0" title="Скопіювати посилання">Скопіювати
+                                посилання</button></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Бігучий рядок -->
+    <div class="marquee-container">
+        <p class="marquee-text">
+            Увага: Все наведене на платформі є демонстраційним. Кожен стиль формується відповідно до ваших кольорів,
+            побажань та
+            смаку.
+        </p>
+    </div>
+    <style>
+        .marquee-container {
+            width: 100%;
+            overflow: hidden;
+            background-color: #f0f0f0;
+            /* можна змінити під ваш дизайн */
+            border: 1px solid #ccc;
+            padding: 8px 0;
+        }
+
+        .marquee-text {
+            display: inline-block;
+            white-space: nowrap;
+            padding-left: 100%;
+            animation: marqueeAnim 40s linear infinite;
+            font-weight: 500;
+            color: #333;
+            /* колір тексту */
+            font-size: 16px;
+        }
+
+        @keyframes marqueeAnim {
+            0% {
+                transform: translateX(0);
+            }
+
+            100% {
+                transform: translateX(-100%);
+            }
+        }
+    </style>
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 ПодаруйСвято🎉</p>
+        </div>
+    </footer>
+
+    <script src="app.js" defer></script>
+
+    <!-- Реєстрація service worker  -->
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/service-worker.js')
+                    .then(reg => console.log('Service Worker зареєстрований', reg))
+                    .catch(err => console.error('Помилка реєстрації SW:', err));
+            });
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>День народження — Платформа Привітань</title>
+    <meta name="description"
+        content="Яскраві та теплі привітання з днем народження для ваших близьких. Персоналізовані лендінги та креативні ідеї." />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="День народження — Платформа Привітань" />
+    <meta property="og:description" content="Яскраві та теплі привітання з днем народження для ваших близьких." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://give-a-giftholiday.netlify.app/birthday.html" />
+    <meta property="og:image" content="https://give-a-giftholiday.netlify.app/images/birthday-preview.jpg" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="День народження — Платформа Привітань" />
+    <meta name="twitter:description" content="Яскраві та теплі привітання з днем народження для ваших близьких." />
+    <meta name="twitter:image" content="https://give-a-giftholiday.netlify.app/images/birthday-preview.jpg" />
+
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" href="favicon.ico" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Pacifico&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <script defer src="app.js"></script>
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">🎉 <span>ПодаруйСвято</span></a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="birthday.html" class="nav-link active">День народження</a></li>
+                    <li><a href="wedding.html" class="nav-link">Весілля</a></li>
+                    <li><a href="christening.html" class="nav-link">Хрещення</a></li>
+                    <li><a href="graduation.html" class="nav-link">Випуск у школі</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-container">
+                <h1 class="hero-title">Привітання з Днем народження</h1>
+                <p class="hero-subtitle">Подаруйте яскраві та душевні привітання близьким людям у їхнє свято.</p>
+            </div>
+            <div class="confetti-container" aria-hidden="true"></div>
+        </section>
+
+        <section id="catalog" class="catalog section">
+            <div class="container">
+                <h2 class="section-title">Каталог привітань на День народження</h2>
+                <div class="catalog-grid">
+                    <article class="card" tabindex="0">
+                        <img src="images/birthday-preview1.jpg" alt="Привітання з квітами" loading="lazy" />
+                        <h3>Привітання з квітами</h3>
+                        <p>Ніжні слова та яскраві квіти – ідеальне поєднання для вашого привітання.</p>
+                        <a href="privitannya-z-kvitamy.html" class="btn btn-secondary">Детальніше</a>
+                    </article>
+                    <article class="card" tabindex="0">
+                        <img src="images/birthday-preview2.jpg" alt="Святковий торт" loading="lazy" />
+                        <h3>Святковий торт</h3>
+                        <p>Солодкі побажання та гарний торт – справжнє свято для іменинника.</p>
+                        <a href="svyatkovyy_tort.html" class="btn btn-secondary">Детальніше</a>
+                    </article>
+                    <article class="card" tabindex="0">
+                        <img src="images/birthday-preview3.jpg" alt="Святковий феєрверк" loading="lazy" />
+                        <h3>Святковий феєрверк</h3>
+                        <p>Яскраві емоції та незабутні миті з нашим феєрверком привітань.</p>
+                        <a href="svyatkovyy-feierverk.html" class="btn btn-secondary">Детальніше</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="share section">
+            <div class="container">
+                <h2 class="section-title">Поділитися платформою</h2>
+                <p>Розкажіть друзям про нас, щоб світ став теплішим і радіснішим.</p>
+                <button id="shareBtn" class="btn btn-primary share-btn" aria-haspopup="true"
+                    aria-expanded="false">Поділитися</button>
+
+                <div id="shareMenu" class="share-menu hidden" role="menu" aria-label="Меню соціального поширення">
+                    <button id="closeShare" class="close-share" aria-label="Закрити меню">&times;</button>
+                    <ul class="share-list">
+                        <li><a href="#" data-share="facebook" role="menuitem" tabindex="0" title="Facebook">Facebook</a>
+                        </li>
+                        <li><a href="#" data-share="twitter" role="menuitem" tabindex="0" title="Twitter">Twitter</a>
+                        </li>
+                        <li><a href="#" data-share="telegram" role="menuitem" tabindex="0" title="Telegram">Telegram</a>
+                        </li>
+                        <li><a href="#" data-share="linkedin" role="menuitem" tabindex="0" title="LinkedIn">LinkedIn</a>
+                        </li>
+                        <li><a href="#" data-share="whatsapp" role="menuitem" tabindex="0" title="WhatsApp">WhatsApp</a>
+                        </li>
+                        <li><button id="copyLink" role="menuitem" tabindex="0" title="Скопіювати посилання">Скопіювати
+                                посилання</button></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="container center-button">
+                <a href="index.html" class="btn btn-secondary">Повернутись на головну</a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 Платформа Привітань.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

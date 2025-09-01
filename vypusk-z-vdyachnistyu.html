@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Випуск 2025 — З вдячністю</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Roboto:wght@400;700&display=swap" />
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Roboto', sans-serif;
+            background: linear-gradient(to bottom, #fbe9e7, #fff);
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        header {
+            background: #e53935;
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+            font-family: 'Marck Script', cursive;
+            font-size: 2.5rem;
+            letter-spacing: 1px;
+            animation: fadeInDown 1.5s ease;
+        }
+
+        section {
+            padding: 2rem;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .photos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+
+        .photos img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .photos img:hover {
+            transform: scale(1.03);
+        }
+
+        blockquote {
+            font-family: 'Marck Script', cursive;
+            font-size: 1.6rem;
+            color: #5d4037;
+            margin: 1.5rem 0;
+            position: relative;
+            padding-left: 2rem;
+            animation: fadeIn 2s ease;
+        }
+
+        blockquote::before {
+            content: "❝";
+            font-size: 3rem;
+            position: absolute;
+            left: 0;
+            top: -10px;
+            color: #d84315;
+        }
+
+        .ovation,
+        .song {
+            display: flex;
+            justify-content: center;
+            margin: 2rem 0;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .ovation button {
+            background: #43a047;
+            color: white;
+            padding: 0.8rem 2rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            cursor: pointer;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+            transition: background 0.3s ease;
+        }
+
+        .ovation button:hover {
+            background: #2e7d32;
+        }
+
+        audio {
+            margin-top: 1rem;
+            width: 100%;
+            max-width: 400px;
+        }
+
+        .back-home {
+            display: inline-block;
+            margin-top: 10px;
+            color: #058325;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        .back-home:hover {
+            color: #030e74;
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            background: #e0e0e0;
+            padding: 1rem;
+            font-size: 0.9rem;
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>Випуск 2025 — З вдячністю 💐</header>
+
+    <section>
+        <blockquote>
+            "Дорогі випускники! Нехай дорога життя буде ясною, а серце — добрим. Дякуємо вам за світлі роки, за щирість
+            і наполегливість!"
+        </blockquote>
+
+        <blockquote>
+            "Від батьків — з любов’ю та гордістю: пам'ятайте — ви можете все. Мрійте, дійте, сяйте!"
+        </blockquote>
+
+        <div class="photos">
+            <img src="foto1.jpg" alt="Фото 1">
+            <img src="foto2.jpg" alt="Фото 2">
+            <img src="foto3.jpg" alt="Фото 3">
+        </div>
+
+        <div class="song">
+            <strong>🎵 Наша пісня для вас:</strong>
+            <audio controls>
+                <source src="song.mp3" type="audio/mpeg">
+                Ваш браузер не підтримує аудіо.
+            </audio>
+        </div>
+
+        <div class="ovation">
+            <button onclick="playOvation()">🎉 Почати овації</button>
+            <audio id="ovation-sound" src="https://cdn.freesound.org/previews/411/411088_5121236-lq.mp3"></audio>
+        </div>
+
+        <blockquote>
+            "Попереду — нові звершення. Але завжди пам’ятайте: ми віримо у вас!"
+        </blockquote>
+    </section>
+
+    <footer>
+        З вдячністю від педагогів і батьків 💖 | Випуск 2025
+        <a href="index.html" class="back-home">← Повернутись на головну</a>
+    </footer>
+
+    <script>
+        function playOvation() {
+            const audio = document.getElementById('ovation-sound');
+            audio.currentTime = 0;
+            audio.play();
+        }
+    </script>
+</body>
+
+</html>
